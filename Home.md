@@ -22,6 +22,18 @@ primos que se procesen por el programa.
 
 ![image](https://user-images.githubusercontent.com/60909590/179659172-60d2d95a-5c2b-414d-a6cb-df75f8598943.png)
 
+
+## UI, API REST 
+
+### Microservicio
+
+Swagger [Swagger ](https://editor.swagger.io/?_ga=2.260912580.839361268.1658197344-1447516963.1658197344)
+
+![image](https://user-images.githubusercontent.com/60909590/179660274-a2d90f26-9a53-430e-9336-eb114fc0dc13.png)
+
+![image](https://user-images.githubusercontent.com/60909590/179660567-084a5b39-549a-45a5-8c3a-e136bb84bc60.png)
+
+
 ***
 
 ## Patron Diseño
