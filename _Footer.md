@@ -1,0 +1,1 @@
+![](https://guru-soft.com/wp-content/uploads/2020/11/logo-gurusoft-header.png)
